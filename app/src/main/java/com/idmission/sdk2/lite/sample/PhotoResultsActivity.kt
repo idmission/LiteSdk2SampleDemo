@@ -74,6 +74,7 @@ internal class PhotoResultsActivity : Activity() {
                 is ProcessedCapture.DocumentDetectionResult.SpoofDocument -> showDocumentImages(processedCaptures)
                 is ProcessedCapture.LiveFaceDetectionResult.RealFace -> showFaceImages(processedCaptures)
                 is ProcessedCapture.LiveFaceDetectionResult.SpoofFace -> showFaceImages(processedCaptures)
+                else -> {} // other capture results have nothing to show here
             }
         }
     }
